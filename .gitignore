@@ -1,0 +1,35 @@
+# 编译产物
+*.bin
+*.o
+*.obj
+*.exe
+*.out
+*.elf
+*.ilk
+*.pdb
+*.idb
+
+# Visual Studio 缓存、中间文件
+.vs/
+*.suo
+*.ipch
+*.db
+*.sdf
+*.opensdf
+*.tlog
+*.log
+*.tmp
+*.recipe
+*.vcxproj.user
+
+# 构建目录（x64/Debug之类）
+x64/
+Debug/
+Release/
+
+# vscode本地配置
+.vscode/
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
